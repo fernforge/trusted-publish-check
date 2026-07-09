@@ -1,0 +1,47 @@
+{
+  "name": "trusted-publish-check",
+  "version": "0.1.0",
+  "description": "Preflight your GitHub Actions workflow for npm OIDC trusted publishing before you hit the misleading 404/ENEEDAUTH at release time. Catches workflow filename mismatch, workflow_call indirection, missing id-token permission, stale npm/Node, and more.",
+  "bin": {
+    "trusted-publish-check": "bin/cli.js"
+  },
+  "type": "commonjs",
+  "main": "src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "npm",
+    "trusted-publishing",
+    "oidc",
+    "github-actions",
+    "publish",
+    "ci",
+    "supply-chain",
+    "eneedauth",
+    "provenance",
+    "devtools"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fernforge/trusted-publish-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fernforge/trusted-publish-check/issues"
+  },
+  "homepage": "https://github.com/fernforge/trusted-publish-check#readme",
+  "license": "MIT",
+  "author": "fernforge",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
